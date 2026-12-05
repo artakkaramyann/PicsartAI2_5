@@ -1,0 +1,13 @@
+# TA-only materials: never pushed (students clone this repo)
+Practice_*/ta/
+Practice_*/TODO.md
+.claude/
+CLAUDE.md
+/requirements.txt
+.idea/
+
+# Local environments and OS files
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
