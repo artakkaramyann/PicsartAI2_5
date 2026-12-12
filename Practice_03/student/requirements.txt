@@ -1,0 +1,6 @@
+# Libraries for the Practice_03 projects (KNN and decision trees)
+pandas
+matplotlib
+seaborn
+scikit-learn
+ipykernel
